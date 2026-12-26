@@ -6,7 +6,7 @@ interface Verse {
     text: string;
 }
 
-const API_KEY = (import.meta as any).env?.VITE_API_BIBLE_KEY || 'I8LpaQ_H2CEc1BTNLIXj8';
+const API_KEY = (import.meta as any).env?.VITE_API_BIBLE_KEY || '';
 const BASE_URL = 'https://rest.api.bible/v1/bibles';
 
 // Map our translation IDs to API.Bible IDs
